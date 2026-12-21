@@ -1,13 +1,13 @@
 # donacord-undelete
-An extension for [donacord](https://github.com/sparklost/donacord) discord TUI client, that persistently stores deleted messages for specific channels/servers and shows them in the chat.  
+An extension for [donacord](https://github.com/donacord/donacord) discord TUI client, that persistently stores deleted messages for specific channels/servers and shows them in the chat.  
 It can be used to create postgres database on the server using bot which will be logging deleted (or all) messages, then users can connect to that database over network, using this same extension and pull messages to show them in their donacord chat.
 
 ## Installing
-See [official extensions documentation](https://github.com/sparklost/donacord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
+See [official extensions documentation](https://github.com/donacord/donacord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
 Available options:
 - Git clone into `Extensions` directory located in donacord config directory.
-- Run `donacord -i https://github.com/sparklost/donacord-undelete`
-- Or use donacord client-side command `install_extension sparklost/donacord-undelete`  
+- Run `donacord -i https://github.com/donacord/donacord-undelete`
+- Or use donacord client-side command `install_extension donacord/donacord-undelete`  
 
 To use postgresql in termux, first install `postgresql`, `cmake` and `clang`. Then install this extension.  
 If running on termux, and get error `No module named _sysconfigdata__linux_arm-linux-androideabi` then run `patch_sysconfigdata.sh` script.

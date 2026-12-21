@@ -6,10 +6,10 @@ import time
 from donacord import formatter, peripherals
 
 EXT_NAME = "Undelete"
-EXT_VERSION = "0.1.5"
+EXT_VERSION = "0.1.6"
 EXT_DONACORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that persistently stores deleted messages for specific channels/servers and shows them in the chat"
-EXT_SOURCE = "https://github.com/sparklost/donacord-undelete"
+EXT_SOURCE = "https://github.com/donacord/donacord-undelete"
 logger = logging.getLogger(__name__)
 
 
